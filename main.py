@@ -53,6 +53,7 @@ def download_yt_video(url: str) -> str:
             return str(TMP_DIR / filename)
         except Exception as e:
             print(f"Error downloading {url}: {e}")
+            raise e
 
 
 def gen_subtitles_elevenlabs(
