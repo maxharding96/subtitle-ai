@@ -52,7 +52,7 @@ def download_yt_video(url: str) -> str:
             filename = info["id"] + "." + info["ext"]
             return str(TMP_DIR / filename)
         except Exception as e:
-            print(f"Error downloading {url}: {e}")
+            print(f"❌ Error downloading {url}")
             raise e
 
 
@@ -170,6 +170,8 @@ def handler():
             gen_subtitles_assembly(input_path=input_path, language_code=langugae_code)
 
         burn_subtitles(input_path)
+
+        print(f"💾 File saved at {input_path}")
     finally:
         if os.path.exists(SUBTITLE_PATH):
             os.remove(SUBTITLE_PATH)
