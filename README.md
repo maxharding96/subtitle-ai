@@ -1,5 +1,5 @@
 # Subtitle AI
-🎬 A Python CLI tool to generate and embed subtitles for your videos.  
+🎬 A Python CLI tool to generate and embed multi-language subtitles for your videos. These can be local files or direct from Youtube.
 
 
 ## 📦 Installation
@@ -17,5 +17,5 @@ uv sync
 Run the CLI with uv:
 
 ```bash
-uv run python main.py path/to/video.mp4
+uv run python main.py
 ```
