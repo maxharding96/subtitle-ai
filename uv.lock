@@ -28,7 +28,7 @@ wheels = [
 
 [[package]]
 name = "assemblyai"
-version = "0.45.4"
+version = "0.45.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -36,9 +36,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/17/d0/5993848b09806b7aecdf64adbf2d15da3b4c8941e230564d64af63aa2290/assemblyai-0.45.4.tar.gz", hash = "sha256:6f7dc7ad7bccc6b5fb54830ad57a6c73ae101652bbb88fa38e7d518a1ac46f79", size = 55466 }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/46/05511da4c7790b88d98d4aebfce1f8d47c68bd9479b61f403ee715d004f7/assemblyai-0.45.5.tar.gz", hash = "sha256:d70d7898d735a379c4248d21fb7730e283186d8479efcc7d5a42ccab0e2b76dd", size = 55527 }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b1/6e/467f999b8123b33a8219fc9b2ca23055a926a10fd7324f01532a13eb1bda/assemblyai-0.45.4-py3-none-any.whl", hash = "sha256:c99c9d7129cdd951cf50ead5e28748de1a10f678b6c91b9895c0b1e4261d6b63", size = 51528 },
+    { url = "https://files.pythonhosted.org/packages/1d/15/804378f8a8d363e4531e2994943ccf06221640ccfcdafd3c584e93012664/assemblyai-0.45.5-py3-none-any.whl", hash = "sha256:c80b3d56971a18f8abb54fe62eae9313c1b07385d9fa00bf5773c73fd6951a5b", size = 51618 },
 ]
 
 [[package]]
@@ -152,7 +152,7 @@ wheels = [
 
 [[package]]
 name = "elevenlabs"
-version = "2.20.1"
+version = "2.21.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -162,9 +162,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/76/0b27ddb7aa9b323e807c991746710c9c105305a324fe6e2807c88db3e6ee/elevenlabs-2.20.1.tar.gz", hash = "sha256:321a5b5425899738af41530b6fe1e9982a6b22c9d82e1e7fe3df8f6dfcc56d50", size = 404610 }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/f7/ede64787c1785db1288631be5285e2192dde03caa28ba1291dbb82e3d475/elevenlabs-2.21.0.tar.gz", hash = "sha256:acfd94a5a313566f672cf893fe41ecc46be2498354029c61e38c5c219252e924", size = 411769 }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/07/9871b59b58df1ca775276343ef97344740e7cec74e725ecc5d7870ff758e/elevenlabs-2.20.1-py3-none-any.whl", hash = "sha256:9ac7eb2ecc57e2a6e7dfb491f3b57ec9e36deb8eff54c35ab1c5fb92f1e80ec8", size = 1087629 },
+    { url = "https://files.pythonhosted.org/packages/d8/d1/5318594c59c2db974aa03c75a91e72023554528395e18fd5a1c8461810ff/elevenlabs-2.21.0-py3-none-any.whl", hash = "sha256:f47e44c7d2d8e9152b71c77f4391b43467eb3ca016123d83fcc2c787e4c5989f", size = 1102878 },
 ]
 
 [[package]]
@@ -427,9 +427,9 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "assemblyai", specifier = ">=0.43.1" },
+    { name = "assemblyai", specifier = ">=0.45.5" },
     { name = "dotenv", specifier = ">=0.9.9" },
-    { name = "elevenlabs", specifier = ">=1.57.0" },
+    { name = "elevenlabs", specifier = ">=2.21.0" },
     { name = "pathlib", specifier = ">=1.0.1" },
     { name = "questionary", specifier = ">=2.1.0" },
     { name = "yt-dlp", specifier = ">=2025.10.22" },
