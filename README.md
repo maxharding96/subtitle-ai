@@ -1,6 +1,5 @@
 # Subtitle AI
-🎬 A Python CLI tool to generate and embed multi-language subtitles for your videos. These can be local files or direct from Youtube.
-
+🎬 A simple, interactive Python CLI tool to generate and embed multilingual subtitles. It can be used on local files or fetch directly from Youtube.
 
 ## 📦 Installation
 
