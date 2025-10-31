@@ -5,9 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "assemblyai>=0.43.1",
+    "assemblyai>=0.45.5",
     "dotenv>=0.9.9",
-    "elevenlabs>=1.57.0",
+    "elevenlabs>=2.21.0",
     "pathlib>=1.0.1",
     "questionary>=2.1.0",
     "yt-dlp>=2025.10.22",
